@@ -1,0 +1,5 @@
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+
+# Only needed to run the original Supabase version (app/original_supabase/):
+supabase>=2.0
